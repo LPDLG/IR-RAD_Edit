@@ -1,2 +1,2 @@
-# MUSE-Edit
-MUSE-Edit dataset
+# MuseEdit
+MuseEdit dataset
