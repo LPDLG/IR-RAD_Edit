@@ -1,2 +1,2 @@
-# IR-RAD_Edit
-IR-RAD_Edit dataset
+# MUSE-Edit
+MUSE-Edit dataset
